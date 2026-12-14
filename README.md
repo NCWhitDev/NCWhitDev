@@ -23,3 +23,5 @@ Outside of coding, I have many hobbies, I am a writer, digital artist, video edi
   <img height=200 align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=NCWhitDev&theme=tokyonight&layout=donut&langs_count=10&card_width=320&hide_border=true" />
   <br>
 </a> -->
+
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=NCWhitDev)](https://github.com/stats-organization/github-stats-extended)
