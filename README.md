@@ -24,4 +24,4 @@ Outside of coding, I have many hobbies, I am a writer, digital artist, video edi
   <br>
 </a> -->
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=NCWhitDev&layout=donut-vertical&langs_count=8&theme=blue_navy&width=600)](https://github-stats-extended.vercel.app/api/top-langs?username=NCWhitDev&layout=donut-vertical&langs_count=8&theme=blue_navy&width=600)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=NCWhitDev&langs_count=8&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=NCWhitDev&langs_count=8&theme=dark_github)
