@@ -12,17 +12,6 @@ I thrive in collaborative environments where diverse perspectives and shared pro
 I have many job interests, such as Game programming, Software engineering, Full-Stack web development, and embedded systems.
 
 Outside of coding, I have many hobbies, I am a writer, digital artist, video editor, and a game designer.
-  
-<!-- <br>"Never stop learning."
-</p> -->
-
-<!-- <a href="https://github.com/NCWhitDev/github-readme-stats">
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api?username=NCWhitDev&theme=tokyonight&show_icons=true&hide_border=true&count_private=true&layout=donut"/>
-</a>
-<a href="https://github.com/anuraghazra/convoychat">
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=NCWhitDev&theme=tokyonight&layout=donut&langs_count=10&card_width=320&hide_border=true" />
-  <br>
-</a> -->
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=NCWhitDev&layout=donut&hide=makefile,shaderlab,HLSL,CSS,Haskell&card_width=350&langs_count=8&theme=ambient_gradient )](https://github-stats-extended.vercel.app/api/top-langs?username=NCWhitDev&hide=makefile,shaderlab,HLSL,Haskell&width=500&layout=donut&langs_count=8&theme=dark_github&hide=c#)
 
